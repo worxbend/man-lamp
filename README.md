@@ -65,14 +65,41 @@ Clearly, the only reasonable engineering response was to write **four parametric
 | **G9** | *"One-Plate Wonder"* | `18.0 mm` (`Ø18.2`) | `1.20×` | `93 × 104 × 177` | `396 cm³` | **1 single piece!** | **PETG** (220V LED) | [`man-lamp-g9-a1mini.zip`](https://github.com/worxbend/man-lamp/releases/download/v1.0.0/man-lamp-g9-a1mini.zip) |
 | **G4** | *"Pocket Rocket (12V)"* | `10.0 mm` (`Ø10.2`) | `1.00×` | `78 × 86 × 148` | `230 cm³` | **1 single piece!** | **PLA or PETG** | [`man-lamp-g4-a1mini.zip`](https://github.com/worxbend/man-lamp/releases/download/v1.0.0/man-lamp-g4-a1mini.zip) |
 
-### Hardware & Cord-with-Switch Shopping List
+### Hardware, Cords & Bulbs — Where to Buy (Ukraine / EU Guide)
 
-| Edition | What to Buy | Bulb That Fits | Engineering Advice |
-|---|---|---|---|
-| **E27** | Standard smooth/threaded E27 Ø37 mm socket (same spec as [`worxbend/plastic-lighthouse`](https://github.com/worxbend/plastic-lighthouse)) | A60 (`Ø60 mm`), G45, ST64 LED | **LED only, print lower body in PETG.** Incandescent bulbs + PLA = unintended Salvador Dalí tribute. |
-| **E14** | **IKEA STRÅLA** cord set (`Ø28 mm`, 4 m cord + switch) or a salt-lamp E14 cord with dimmer/switch | G45 / P45 (`Ø45 mm`), C35 candle | Least electrical fuss. Half the filament of E27, zero ankle seams, instant mood lighting. |
-| **G9** | Ceramic G9 socket (`Ø18 mm`) + inline-switch 220V EU cord (join with WAGO 221 or heatshrink) | G9 LED capsule (`Ø15–18 mm`, 3–5 W) | Prints **all at once** on an A1 mini. Zero glue, maximum drama per gram of filament. |
-| **G4** | Ceramic G4 socket (`Ø9–10 mm`) + 12V DC adapter with inline switch | G4 12V LED capsule (`Ø10–12 mm`) | Touch-safe 12V, barely warm, **100% PLA-friendly**. Great gift for coworkers you barely know. |
+Every variant below can be assembled **without soldering** using parts stocked across **Епіцентр (`epicentrk.ua`)**, **Rozetka (`rozetka.com.ua`)**, **Prom.ua (`prom.ua`)**, and **IKEA**.
+
+| Edition | Socket + Cord with Switch | Recommended LED Bulb (Warm 2700–3000K) | Approx. Budget (UA) |
+|---|---|---|---:|
+| **G4 (12V)** *(PLA-safe, works from Power Bank!)* | • Ceramic mini G4 holder `Ø8–10 mm` (`ElectroHouse EH-LMP-1298`, `Horoz`, `Lemanso`) — **not** the `Ø17 mm` combo `G4/G5.3/G6.35`!<br>• DC `5.5×2.1` female screw-terminal adapter (*«гніздо DC 5.5x2.1 мама клемник під гвинт»*)<br>• DC `5.5×2.1` inline-switch cable (*«кабель DC 5.5x2.1 з вимикачем»*)<br>• Any `12V 1A` router PSU or `USB → 12V` power-bank cable | **Silicone LED G4 12V capsule** `2W–3W`, `2700–3000K`, `Ø10–13 × 35–38 mm` (*Feron LB-420 / LB-422*, *Videx G4e*, *Eurolamp*, *Biom*, *Sivio*) | `~150–300 ₴` |
+| **G4 (220V)** *(minimal parts, use PETG)* | • Ceramic mini G4 holder `Ø8–10 mm` rated `250V`<br>• `220V` cord with EU plug & inline switch (`2×0.5`, 1.5 m: *E.NEXT*, *EMT*, *Profix*, *Євросвітло*)<br>• `2× WAGO 221-2411` inline lever connectors | **LED G4 220V capsule** `2W–3W`, `3000K`, `Ø10–13 × 35–38 mm` (*Feron LB-423*, *Videx*, *Horoz*, *Biom* — **check 220V label, never plug a 12V bulb into 220V!**) | `~160–290 ₴` |
+| **G9 (220V)** *(single-piece 177 mm A1 mini)* | • Ceramic G9 holder `Ø18 mm` with leads (*Lemanso*, *Horoz*, *ElectroHouse*, *Brille*)<br>• `220V` cord with EU plug & inline switch + `2× WAGO 221-2411` | **LED G9 capsule** `3W–5W`, `3000K`, `Ø14–16 × 49–55 mm` (*Eurolamp*, *Electrum*, *Osram*, *Brille*, *Bellight*) | `~170–320 ₴` |
+| **E14 (220V)** *(plug-and-play, 2 parts)* | • **IKEA STRÅLA** cord set (`Ø28 mm`, 4 m + switch), **or**<br>• Ready-made *«патрон E14 зі шнуром і вимикачем»* / *«шнур для соляної лампи E14»* (*Lemanso*, *Фабрика Едисона*) | **LED E14 globe G45 / P45** `4W–6W`, `2700–3000K` (filament or frosted: *IKEA SOLHETTA*, *ETRON*, *Brille*, *Eurolamp*, *Luxel*) or **C35** candle | `~180–380 ₴` |
+| **E27 (220V)** *(full-size 337 mm showcase)* | • Smooth/threaded E27 `Ø37 mm` socket + inline-switch cord (same spec as [`worxbend/plastic-lighthouse`](https://github.com/worxbend/plastic-lighthouse)) | **LED E27 A60** (`Ø60 mm`), **G45**, or vintage **ST64** filament `4W–7W`, `2700K` (LED only — never incandescent!) | `~200–400 ₴` |
+
+<details>
+<summary>🛒 Direct search links for Ukrainian stores (Епіцентр · Rozetka · Prom.ua)</summary>
+
+#### G4 (12V / 220V) — Miniature Kit (No Soldering)
+- **Патрон G4 керамічний (`Ø8–10 mm`):** [Prom.ua](https://prom.ua/ua/search?search_term=%D0%BF%D0%B0%D1%82%D1%80%D0%BE%D0%BD%20%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D1%87%D0%BD%D0%B8%D0%B9%20G4%20%D0%B7%20%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BE%D0%BC) · [Rozetka](https://rozetka.com.ua/ua/search/?text=%D0%BF%D0%B0%D1%82%D1%80%D0%BE%D0%BD+G4+%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D1%96%D1%87%D0%BD%D0%B8%D0%B9) · [Епіцентр](https://epicentrk.ua/ua/search/?q=%D0%BF%D0%B0%D1%82%D1%80%D0%BE%D0%BD+G4)
+- **Лампа LED G4 12V (тепла, силікон `Ø10–13 mm`):** [Rozetka](https://rozetka.com.ua/ua/search/?text=%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0+LED+G4+12V+3000K) · [Епіцентр](https://epicentrk.ua/ua/search/?q=%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0+LED+G4+12V) · [Prom.ua](https://prom.ua/ua/search?search_term=%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0%20LED%20G4%2012V%20%D1%81%D0%B8%D0%BB%D1%96%D0%BA%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0%203000K)
+- **Лампа LED G4 220V (тепла, капсула):** [Rozetka](https://rozetka.com.ua/ua/search/?text=%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0+LED+G4+220V+3000K) · [Епіцентр](https://epicentrk.ua/ua/search/?q=%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0+LED+G4+220V)
+- **Кабель DC 5.5×2.1 з вимикачем (12V):** [Prom.ua](https://prom.ua/ua/search?search_term=%D0%BA%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20DC%205.5x2.1%20%D0%B7%20%D0%B2%D0%B8%D0%BC%D0%B8%D0%BA%D0%B0%D1%87%D0%B5%D0%BC) · [Rozetka](https://rozetka.com.ua/ua/search/?text=%D0%BA%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C+DC+5.5x2.1+%D0%B7+%D0%B2%D0%B8%D0%BC%D0%B8%D0%BA%D0%B0%D1%87%D0%B5%D0%BC)
+- **Гніздо DC 5.5×2.1 «мама» під гвинти:** [Prom.ua](https://prom.ua/ua/search?search_term=%D1%80%D0%BE%D0%B7%27%D1%94%D0%BC%20DC%205.5x2.1%20%D0%BC%D0%B0%D0%BC%D0%B0%20%D0%BA%D0%BB%D0%B5%D0%BC%D0%BD%D0%B8%D0%BA) · [Rozetka](https://rozetka.com.ua/ua/search/?text=%D1%80%D0%BE%D0%B7%27%D1%94%D0%BC+DC+5.5x2.1+%D0%BC%D0%B0%D0%BC%D0%B0+%D0%BA%D0%BB%D0%B5%D0%BC%D0%BD%D0%B8%D0%BA)
+
+#### G9 / E14 / E27 (220V)
+- **Шнур 220В з вилкою і вимикачем:** [Епіцентр](https://epicentrk.ua/ua/search/?q=%D1%88%D0%BD%D1%83%D1%80+%D0%B7+%D0%B2%D0%B8%D0%BB%D0%BA%D0%BE%D1%8E+%D1%96+%D0%B2%D0%B8%D0%BC%D0%B8%D0%BA%D0%B0%D1%87%D0%B5%D0%BC) · [Rozetka](https://rozetka.com.ua/ua/search/?text=%D1%88%D0%BD%D1%83%D1%80+%D0%B7+%D0%B2%D0%B8%D0%BB%D0%BA%D0%BE%D1%8E+%D1%96+%D0%B2%D0%B8%D0%BC%D0%B8%D0%BA%D0%B0%D1%87%D0%B5%D0%BC) · [Prom.ua](https://prom.ua/ua/search?search_term=%D1%88%D0%BD%D1%83%D1%80%20%D0%B7%20%D0%B2%D0%B8%D0%BB%D0%BA%D0%BE%D1%8E%20%D1%96%20%D0%B2%D0%B8%D0%BC%D0%B8%D0%BA%D0%B0%D1%87%D0%B5%D0%BC)
+- **Патрон G9 керамічний + лампа G9 3000K:** [Епіцентр G9 патрон](https://epicentrk.ua/ua/search/?q=%D0%BF%D0%B0%D1%82%D1%80%D0%BE%D0%BD+G9) · [Епіцентр G9 LED](https://epicentrk.ua/ua/search/?q=%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0+LED+G9+3000K) · [Rozetka G9 LED](https://rozetka.com.ua/ua/search/?text=LED+%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0+G9+3000K)
+- **Патрон E14 зі шнуром + кулька G45:** [Prom.ua E14 шнур](https://prom.ua/ua/search?search_term=%D0%BF%D0%B0%D1%82%D1%80%D0%BE%D0%BD%20E14%20%D0%B7%20%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BE%D0%BC%20%D1%96%20%D0%B2%D0%B8%D0%BC%D0%B8%D0%BA%D0%B0%D1%87%D0%B5%D0%BC) · [Rozetka G45 E14](https://rozetka.com.ua/ua/search/?text=%D1%84%D1%96%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82%D0%BD%D0%B0+%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0+G45+E14+%D1%82%D0%B5%D0%BF%D0%BB%D0%B0) · [Епіцентр G45 E14](https://epicentrk.ua/ua/search/?q=%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0+LED+%D1%84%D1%96%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D1%82%D0%BD%D0%B0+G45+E14)
+- **Прохідні клемники WAGO 221-2411 (без паяння):** [Prom.ua](https://prom.ua/ua/search?search_term=WAGO%20221-2411) · [Rozetka](https://rozetka.com.ua/ua/search/?text=WAGO+221-2411)
+
+**No-solder wiring quick reference:**
+```
+12V G4:  [12V PSU or USB→12V] ─► [DC 5.5×2.1 switch cable] ─► [DC screw jack] ─► [G4 ceramic] ─► [G4 12V LED]
+220V:    [220V plug + switch cord] ─► [2× WAGO 221-2411] ─► [G4 / G9 ceramic] ─► [G4/G9 220V LED]
+```
+
+</details>
 
 ---
 
